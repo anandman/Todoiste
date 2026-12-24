@@ -1,17 +1,17 @@
 {
-  "version": "215",
-  "commit": "e4ffe54ce88fdf31eac0a56b26a5730e0e30f380",
-  "todoiste_version": "1.2.9",
-  "todoiste_build": "13",
+  "version": "216",
+  "commit": "02bf91f95f270b10813b14e7cad37bbc7abb484d",
+  "todoiste_version": "1.2.10",
+  "todoiste_build": "14",
   "sha256": {
     "common.js": "8270c5d8b1fe258753bd4b58496e8a05faa02f447dbceff1b9e201f5f2e8ec57",
     "icon128.png": "42a97135a6af30747f6b7a6c3d40f2dec1a891c22214cc3783f9c49cddad2b33",
     "inject.js": "7e07107f6c36d607da1a0c860ff8c78850a833bd6fda621fcec01d30ceee6512",
-    "manifest.json": "b1215651a9c435088e5280102e99005666903dd9828af715b62ca696ce49db09",
+    "manifest.json": "65c573dd4674f6f8fa0a00cbf56f07037723d66301f8d99882f22e679c364535",
     "mousetrap.js": "8e1622b52b2eb95993345fdbd12a94a59f605528a4657da93b2e61b4bae0f41f",
     "options-page.css": "158ce8134b0730cb4d1b75c5e3bc340d8484cf70072fd0d8f9f6189c3b7248b2",
     "options-page.html": "a0c8d3da32a445f14ee06fd7929bb451208dee18c9024d42344c54a561db29dd",
     "options-page.js": "ea47ed84ee4b313d12716bf4d000934a53fb61f6ba0fe1a4c3b8ea545dc4c661",
-    "todoist-shortcuts.js": "1efb70ec67310614282670adb15955189b69afb901b672e44900b24b2bec87ae"
+    "todoist-shortcuts.js": "688d579365795049ba23f516ad4f61cebb3645565cf8f5a85237be097dafe77c"
   }
 }
